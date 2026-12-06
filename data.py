@@ -1,5 +1,5 @@
 # File with constants
-URBAN_ROUTES_URL = 'https://cnt-0a02e91b-97a9-46bb-9667-0defc95ff2d7.containerhub.tripleten-services.com?lng=es'
+URBAN_ROUTES_URL = 'https://cnt-f30953f0-6a88-4847-88bb-daf8fded517f.containerhub.tripleten-services.com?lng=es'
 ADDRESS_FROM = 'East 2nd Street, 601'
 ADDRESS_TO = '1300 1st St'
 PHONE_NUMBER = '+1 123 123 12 12'
